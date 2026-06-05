@@ -1,0 +1,243 @@
+{% load static %}
+
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>Gamified Learning</title>
+
+<link
+rel="stylesheet"
+href="{% static 'css/style.css' %}">
+
+<link
+rel="stylesheet"
+href="{% static 'css/game_world.css' %}">
+
+</head>
+
+<body>
+
+<div class="navbar">
+
+<select
+id="user"
+onchange="changeUser()">
+
+<option>Abhinav</option>
+<option>Lahu</option>
+<option>Prateek</option>
+<option>Hitesh</option>
+<option>Ram</option>
+<option>Sanket</option>
+<option>Aniket</option>
+
+</select>
+
+<img
+class="logo"
+src="{% static 'images/citi.png' %}">
+
+<div>
+
+🔔
+
+⚙️
+
+</div>
+
+</div>
+
+
+<div class="container">
+
+<div class="sidebar">
+
+<h2>
+
+Learning
+
+</h2>
+
+<a href="/">Dashboard</a>
+
+<a href="/leaderboard">
+Leaderboard
+</a>
+
+<a href="/learning">
+Learning
+</a>
+
+<a href="/game">
+
+Credit Explorer
+
+</a>
+
+<a href="/quiz">
+Quiz
+</a>
+
+<a href="/analytics">
+Analytics
+</a>
+<a href="/creditverse">
+
+🎮 CreditVerse
+
+</a>
+<a href="/profile">
+Profile
+</a>
+
+</div>
+
+
+<div class="content">
+
+{% block content %}
+
+{% endblock %}
+
+</div>
+
+</div>
+
+
+<footer>
+
+Gamified Learning Platform
+
+</footer>
+
+<script
+src="{% static 'js/app.js' %}">
+
+</script>
+
+<script
+src="{% static 'js/game.js' %}">
+</script>
+
+<script
+src="{% static 'js/game_world.js' %}">
+</script>
+
+
+<div id="chatWidget">
+
+<div
+id="chatToggle"
+onclick="toggleChat()">
+
+💬
+
+</div>
+
+
+<div
+id="chatWindow"
+class="collapsed">
+
+<div id="chatHeader">
+
+<div>
+
+Learning Assistant
+
+</div>
+
+
+<div>
+
+<button
+onclick="toggleChat()">
+
+−
+
+</button>
+
+</div>
+
+</div>
+
+
+<div id="chatSuggestions">
+
+<button
+onclick="quickAsk(
+'What is credit line'
+)">
+
+Credit Line
+
+</button>
+
+
+<button
+onclick="quickAsk(
+'Explain Credit Line A'
+)">
+
+Line A
+
+</button>
+
+
+<button
+onclick="quickAsk(
+'Different credit lines'
+)">
+
+Products
+
+</button>
+
+</div>
+
+
+
+<div id="chatBody">
+
+Hi 👋
+
+Ask me about credit lines.
+
+</div>
+
+
+<div id="chatInputArea">
+
+<input
+id="chatInput"
+placeholder=
+"Ask question...">
+
+
+<button
+onclick="askBot()">
+
+Send
+
+</button>
+
+</div>
+
+</div>
+
+
+
+
+
+</div>
+
+
+<script
+src="{% static 'js/chatbot.js' %}">
+</script>
+</body>
+
+</html>

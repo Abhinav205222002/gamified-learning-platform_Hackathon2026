@@ -1,0 +1,116 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h1>
+
+Credit Odyssey
+
+</h1>
+
+<div class="game-grid">
+
+<div class="scenario">
+
+<h2>
+
+Scenario
+
+</h2>
+
+<p>
+
+Balance:
+₹300
+
+</p>
+
+<p>
+
+Purchase:
+₹500
+
+</p>
+
+<p>
+
+Need:
+₹200
+
+</p>
+
+
+<button
+onclick="playCredit()">
+
+Use Credit Line A
+
+</button>
+
+</div>
+
+
+
+<div class="result">
+
+<h2>
+
+Result
+
+</h2>
+
+<div
+id="gameResult">
+
+Start Playing
+
+</div>
+
+<div
+id="xpEarned">
+
+XP:0
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<div class="panel">
+
+<h2>
+
+Choose Repayment
+
+</h2>
+
+
+<button
+onclick="repay(3)">
+
+3 Days
+
+</button>
+
+
+<button
+onclick="repay(7)">
+
+7 Days
+
+</button>
+
+
+<button
+onclick="repay(15)">
+
+15 Days
+
+</button>
+
+</div>
+
+{% endblock %}

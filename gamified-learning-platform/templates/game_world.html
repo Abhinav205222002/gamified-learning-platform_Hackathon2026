@@ -1,0 +1,82 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h1>🎮 CreditVerse</h1>
+
+<div class="game-hud">
+
+XP:
+<span id="xp">0</span>
+
+</div>
+
+
+<div id="world">
+
+<div id="player">
+
+🧍
+
+</div>
+
+
+<div class="object bank">
+
+🏦
+
+</div>
+
+</div>
+
+
+<div class="controls">
+
+<button onclick="movePlayer(0,-50)">
+
+↑ UP
+
+</button>
+
+
+<button onclick="movePlayer(-50,0)">
+
+← LEFT
+
+</button>
+
+
+<button onclick="movePlayer(50,0)">
+
+RIGHT →
+
+</button>
+
+
+<button onclick="movePlayer(0,50)">
+
+↓ DOWN
+
+</button>
+
+</div>
+
+
+<div id="dialog">
+
+Try movement
+
+</div>
+
+
+<script>
+
+window.onload=function(){
+
+initGame()
+
+}
+
+</script>
+
+{% endblock %}
